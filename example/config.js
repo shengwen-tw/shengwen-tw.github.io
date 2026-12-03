@@ -136,7 +136,7 @@ module.exports = {
         title: 'Community Talks',
         data: [
           {
-  	      title: 'Sciwork Conference 2026: On the Tenth Anniversary of AlphaGo - An Introduction to Reinforcement Learning and Planning',
+  	      title: 'Sciwork Conference 2026: On the Tenth Anniversary of AlphaGo - An Introduction to Reinforcement Learning and Planning [[Slides]](https://drive.google.com/file/d/1-Vmo6Jw6YgvgWdky_6eiiSnbyZN7M4eO/view)',
   	      location: 'Taipei, Taiwan',
 	      date: 'Dec 5 2026',
           }, {
