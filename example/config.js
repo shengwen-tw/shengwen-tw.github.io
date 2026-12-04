@@ -96,7 +96,7 @@ module.exports = {
       title: 'Control and Decision Making',
     }, {
       icon: ['fas', 'fa-microchip'],
-      title: 'Embedded and Real-Time Systems',
+      title: 'System Software',
     }, {
       icon: ['fab', 'linux'],
       title: 'Open Source Software',
