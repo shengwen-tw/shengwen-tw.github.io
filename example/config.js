@@ -178,7 +178,7 @@ module.exports = {
       title: 'Conference Papers',
       data: [
         {
-	  title: 'S.-W. Cheng and T.-H. Cheng, “Data-Driven Estimation of Quadrotor Motor Efficiency via Residual Minimization,” American Control Conference (ACC), New Orleans, USA, 2026. [IEEE Xplore:11615879](https://ieeexplore.ieee.org/abstract/document/11615879).',
+	  title: 'S.-W. Cheng and T.-H. Cheng, “Data-Driven Estimation of Quadrotor Motor Efficiency via Residual Minimization,” American Control Conference (ACC), New Orleans, LA, USA, 2026. [IEEE Xplore:11615879](https://ieeexplore.ieee.org/abstract/document/11615879).',
 	  location: '',
 	  date: '',
         }, {
