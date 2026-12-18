@@ -95,8 +95,8 @@ module.exports = {
       icon: ['fas', 'project-diagram'],
       title: 'Control and Decision Making',
     }, {
-      icon: ['fas', 'fa-microchip'],
-      title: 'Embedded and System Software',
+      icon: ['fas', 'shield-check'],
+      title: 'Safety-Critical Software',
     }, {
       icon: ['fab', 'linux'],
       title: 'Open Source Software',
