@@ -10,7 +10,7 @@ module.exports = {
 
 'I have a strong background in hardware-software integration, with work spanning robotics, embedded systems, real-time operating systems (RTOS), and virtual machines. A representative [project](/research/flight-control/) from my research at the [Networked Control Robotics Lab (NCRL)](https://en.ncrl.lab.nycu.edu.tw/), under the supervision of [Dr. Teng-Hu Cheng](https://me.nycu.edu.tw/en/people/teacher/Teng-Hu-Cheng-18641258), was a quadrotor flight control system built with nonlinear control and sensor fusion algorithms. The system was licensed to the [Taiwan Space Agency (TASA)](https://www.tasa.org.tw/en-US) for scientific research purposes.',
 
-'I am also an active open-source contributor and have presented my work at leading open-source events, including [Open Source Summit](https://events.linuxfoundation.org/open-source-summit-north-america/) organized by the [Linux Foundation](https://www.linuxfoundation.org/).',
+'I am also an active open-source contributor and have presented at leading open-source conferences, including [Open Source Summit](https://events.linuxfoundation.org/open-source-summit-north-america/), organized by the [Linux Foundation](https://www.linuxfoundation.org/).',
   ],
   avatar: 'profile.png',
   professions: [
