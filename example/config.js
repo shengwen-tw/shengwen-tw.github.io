@@ -6,7 +6,7 @@ module.exports = {
   author: 'Sheng-Wen Cheng',
   authorAlternative: '鄭聖文',
   introduction: [
-'Hi, I’m Sheng-Wen (Colin) Cheng, a system software engineer with the [Platform Security Controller (PSC)](https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/text/AR/BootArchitecture/JetsonAgxOrinBootFlow.html) team at NVIDIA, where I develop secure bootloader software to ensure system integrity during the boot process. Beyond my role at NVIDIA, I build low-level software at the intersection of robotics, control engineering, and real-time systems.',
+'Hi, I’m Sheng-Wen (Colin) Cheng, a system software engineer with the [Platform Security Controller (PSC)](https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/text/AR/BootArchitecture/JetsonAgxOrinBootFlow.html) team at NVIDIA, where I develop secure boot software. Beyond this role, my research lies at the intersection of robotics, control theory, and artificial intelligence.',
 
 'I have a strong background in hardware-software integration, with work spanning robotics, embedded systems, real-time operating systems (RTOS), and virtual machines. A representative [project](/research/flight-control/) from my research at the [Networked Control Robotics Lab (NCRL)](https://en.ncrl.lab.nycu.edu.tw/), under the supervision of [Dr. Teng-Hu Cheng](https://me.nycu.edu.tw/en/people/teacher/Teng-Hu-Cheng-18641258), was a quadrotor flight control system built with nonlinear control and sensor fusion algorithms. The system was licensed to the [Taiwan Space Agency (TASA)](https://www.tasa.org.tw/en-US) for scientific research purposes.',
 
