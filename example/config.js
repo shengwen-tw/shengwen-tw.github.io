@@ -132,7 +132,7 @@ module.exports = {
           },
           {
             title: 'OpenTechConf 2025: Building a Quadrotor Simulator with Python - Modeling, Simulation, and Control [[Slides]](https://drive.google.com/file/d/1Oc-OfTaBOS4-Ut4LMXkFd4vc9sJBr5s8/view?fbclid=IwY2xjawM0sS9leHRuA2FlbQIxMABicmlkETFQS240alZ0d0pCS0hXRXN3AR4c9Y9pQykGagwCiAT0a84OlyRuoPozOFF2ng8ZyYwwvKGd4m7W91oPA3xw9A_aem_5FYP7iKGktVP1OJBBpa-mA)',
-            location: 'AWS Office in Hong Kong',
+            location: 'Hong Kong',
             date: 'Sep 13 2025',
           },
           {
@@ -165,19 +165,13 @@ module.exports = {
     ],
     experience: [
       {
-      title: 'Journal Papers',
+      title: '',
       data: [
         {
-	  title: 'S.-W. Cheng, T.-H. Cheng, and C.-C. Huang, “RotorBench: A Unified SE(3) Benchmark for Quadrotor Controllers under Disturbance and Model Uncertainty,” manuscript in preparation.',
+	  title: 'S.-W. Cheng, T.-H. Cheng, and C.-C. Huang, “RotorBench: A Unified SE(3) Framework for Comparing Quadrotor Controllers under Disturbance and Model Uncertainty,” manuscript in preparation.',
 	  location: '',
 	  date: '',
-        },
-      ],
-    },
-      {
-      title: 'Conference Papers',
-      data: [
-        {
+        }, {
 	  title: 'S.-W. Cheng and T.-H. Cheng, “Data-Driven Estimation of Quadrotor Motor Efficiency via Residual Minimization,” American Control Conference (ACC), New Orleans, LA, USA, 2026. [IEEE Xplore:11615879](https://ieeexplore.ieee.org/abstract/document/11615879).',
 	  location: '',
 	  date: '',
