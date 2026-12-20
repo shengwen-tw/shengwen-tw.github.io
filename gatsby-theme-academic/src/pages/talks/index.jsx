@@ -32,7 +32,7 @@ const generateExperience = (data) => (
     style={{ margin: '20px 5px', padding: '0px' }}
     // hoverable
     bordered
-    header={<h3>{data.title || ''}</h3>}
+    header={data.title ? <h3>{data.title}</h3> : undefined}
   >
     <PanelGroup>
       {data.data.map(generateListItem)}

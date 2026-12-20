@@ -102,63 +102,63 @@ module.exports = {
       title: 'Open Source Software',
     }],
     talks: [
-        {
-          title: 'International Conference Talks',
-          data: [
-            {
-  	      title: 'OSSNA 2026: Demystifying VirtIO-GPU: Building a Graphics Virtualization Bridge from Scratch [[Video]](https://www.youtube.com/watch?v=BDDEyVUcTLw) [[Slides]](https://drive.google.com/file/d/10wy7cwmIsmio1vyK8wGzJcXoRXqTLwY5/view?usp=sharing)',
-  	      location: 'Minneapolis, Minnesota, USA',
-	      date: 'May 19 2026',
-            }, {
-  	      title: 'EOSS 2024: Crafting a Vision-Aided Software Stack for UAV [[Video]](https://www.youtube.com/watch?v=xTfPdS7LA34) [[Slides]](https://drive.google.com/file/d/1aXPNn7SbN5oBkVzIqHo13JiRVv_63CJi/view?usp=sharing)',
-  	      location: 'Seattle, Washington, USA',
-	      date: 'Apr 16 2024',
-            }
-          ],
-        }, {
-          title: 'Keynotes & Invited Talks',
-          data: [
-            {
-              title: 'MOPCON 2026: Learning to Fly in Simulation: Quadrotor Reinforcement Learning from First Principles [[Slides]](https://drive.google.com/file/d/1c_4MA8ceyZF0MGvRW2RbgGcnUMv3Eu-h/view?usp=drive_link)',
-              location: 'Kaohsiung, Taiwan',
-              date: 'Oct 31 2026',
-            }, {
-              title: 'MOPCON 2024 Keynote: Trends in Machine Learning for Unmanned Aerial Vehicle Applications [[Slides]](https://drive.google.com/file/d/1UmSeU8Y63s4cASBFNWM_zi5ll2J9EIJx/view?usp=sharing)',
-              location: 'Kaohsiung, Taiwan',
-              date: 'Oct 26 2024',
-            }, {
-              title: 'PEGATRON Corporation: Trends and Lessons Learned in Deep Learning and Generative AI Applications for UAV',
-    	      location: 'Taipei, Taiwan',
-  	      date: 'Dec 19 2024',
-            }
-          ],
-        }, {
-        title: 'Community Talks',
+      {
+        title: '',
         data: [
           {
-  	      title: 'Sciwork Conference 2026: On the Tenth Anniversary of AlphaGo - An Introduction to Reinforcement Learning and Planning [[Slides]](https://drive.google.com/file/d/1-Vmo6Jw6YgvgWdky_6eiiSnbyZN7M4eO/view)',
-  	      location: 'Taipei, Taiwan',
-	      date: 'Dec 5 2026',
-          }, {
-  	      title: 'COSCUP 2026: The Illusion of Hardware: How Modern Virtual Machines Work [[Slides]](https://drive.google.com/file/d/1OwC0eo8sWeRmDrPONtk9EZb1jCm9hCAa/view?usp=sharing)',
-  	      location: 'Taipei, Taiwan',
-	      date: 'Aug 2026',
-          },          {
-  	      title: 'Sciwork Seminar 2026: From Optimal Control to Reinforcement Learning for Quadrotor Drones [[Slides]](https://drive.google.com/file/d/1Y3XgF9OthbjNDhyO93OfG7P_fOf9K6aa/view?usp=sharing)',
-  	      location: 'Hsinchu, Taiwan',
-	      date: 'June 13 2026',
-          }, {
-  	      title: 'OpenTechConf 2025: Building a Quadrotor Simulator with Python - Modeling, Simulation, and Control [[Slides]](https://drive.google.com/file/d/1Oc-OfTaBOS4-Ut4LMXkFd4vc9sJBr5s8/view?fbclid=IwY2xjawM0sS9leHRuA2FlbQIxMABicmlkETFQS240alZ0d0pCS0hXRXN3AR4c9Y9pQykGagwCiAT0a84OlyRuoPozOFF2ng8ZyYwwvKGd4m7W91oPA3xw9A_aem_5FYP7iKGktVP1OJBBpa-mA)',
-  	      location: 'AWS Office in Hong Kong',
-	      date: 'Sep 13 2025',
-          }, {
-              title: 'COSCUP 2024: Creating a Linux-like Real-Time Operating System for Quadrotor Drones [[Video]](https://www.youtube.com/watch?v=Ft4jBW732nU) [[Slides]](https://drive.google.com/file/d/16S8ZRC-lhT15CXwWIy-RIIWXl5Ertqo5/view)',
-    	      location: 'Taipei, Taiwan',
-	      date: 'Aug 3 2024',
-          }, {
-              title: 'COSCUP 2023: Tenok - Build a Real-Time Operating System for Robotics [[Video]](https://www.youtube.com/watch?v=w87l__ShgVw) [[Slides]](https://drive.google.com/file/d/1p8YJVPVwFAEknMXPbXzjj0y0p5qcqT2T/view)',
-	      location: 'Taipei, Taiwan',
-	      date: 'Jul 29 2023',
+            title: 'Sciwork Conference 2026: On the Tenth Anniversary of AlphaGo - An Introduction to Reinforcement Learning and Planning [[Slides]](https://drive.google.com/file/d/1-Vmo6Jw6YgvgWdky_6eiiSnbyZN7M4eO/view)',
+            location: 'Taipei, Taiwan',
+            date: 'Dec 5 2026',
+          },
+          {
+            title: 'MOPCON 2026: Learning to Fly in Simulation: Quadrotor Reinforcement Learning from First Principles [[Slides]](https://drive.google.com/file/d/1c_4MA8ceyZF0MGvRW2RbgGcnUMv3Eu-h/view?usp=drive_link)',
+            location: 'Kaohsiung, Taiwan',
+            date: 'Oct 31 2026',
+          },
+          {
+            title: 'COSCUP 2026: The Illusion of Hardware: How Modern Virtual Machines Work [[Slides]](https://drive.google.com/file/d/1OwC0eo8sWeRmDrPONtk9EZb1jCm9hCAa/view?usp=sharing)',
+            location: 'Taipei, Taiwan',
+            date: 'Aug 2026',
+          },
+          {
+            title: 'Sciwork Seminar 2026: From Optimal Control to Reinforcement Learning for Quadrotor Drones [[Slides]](https://drive.google.com/file/d/1Y3XgF9OthbjNDhyO93OfG7P_fOf9K6aa/view?usp=sharing)',
+            location: 'Hsinchu, Taiwan',
+            date: 'June 13 2026',
+          },
+          {
+            title: 'OSSNA 2026: Demystifying VirtIO-GPU: Building a Graphics Virtualization Bridge from Scratch [[Video]](https://www.youtube.com/watch?v=BDDEyVUcTLw) [[Slides]](https://drive.google.com/file/d/10wy7cwmIsmio1vyK8wGzJcXoRXqTLwY5/view?usp=sharing)',
+            location: 'Minneapolis, Minnesota, USA',
+            date: 'May 19 2026',
+          },
+          {
+            title: 'OpenTechConf 2025: Building a Quadrotor Simulator with Python - Modeling, Simulation, and Control [[Slides]](https://drive.google.com/file/d/1Oc-OfTaBOS4-Ut4LMXkFd4vc9sJBr5s8/view?fbclid=IwY2xjawM0sS9leHRuA2FlbQIxMABicmlkETFQS240alZ0d0pCS0hXRXN3AR4c9Y9pQykGagwCiAT0a84OlyRuoPozOFF2ng8ZyYwwvKGd4m7W91oPA3xw9A_aem_5FYP7iKGktVP1OJBBpa-mA)',
+            location: 'AWS Office in Hong Kong',
+            date: 'Sep 13 2025',
+          },
+          {
+            title: 'PEGATRON Corporation: Trends and Lessons Learned in Deep Learning and Generative AI Applications for UAV',
+            location: 'Taipei, Taiwan',
+            date: 'Dec 19 2024',
+          },
+          {
+            title: 'MOPCON 2024 Keynote: Trends in Machine Learning for Unmanned Aerial Vehicle Applications [[Slides]](https://drive.google.com/file/d/1UmSeU8Y63s4cASBFNWM_zi5ll2J9EIJx/view?usp=sharing)',
+            location: 'Kaohsiung, Taiwan',
+            date: 'Oct 26 2024',
+          },
+          {
+            title: 'COSCUP 2024: Creating a Linux-like Real-Time Operating System for Quadrotor Drones [[Video]](https://www.youtube.com/watch?v=Ft4jBW732nU) [[Slides]](https://drive.google.com/file/d/16S8ZRC-lhT15CXwWIy-RIIWXl5Ertqo5/view)',
+            location: 'Taipei, Taiwan',
+            date: 'Aug 3 2024',
+          },
+          {
+            title: 'EOSS 2024: Crafting a Vision-Aided Software Stack for UAV [[Video]](https://www.youtube.com/watch?v=xTfPdS7LA34) [[Slides]](https://drive.google.com/file/d/1aXPNn7SbN5oBkVzIqHo13JiRVv_63CJi/view?usp=sharing)',
+            location: 'Seattle, Washington, USA',
+            date: 'Apr 16 2024',
+          },
+          {
+            title: 'COSCUP 2023: Tenok - Build a Real-Time Operating System for Robotics [[Video]](https://www.youtube.com/watch?v=w87l__ShgVw) [[Slides]](https://drive.google.com/file/d/1p8YJVPVwFAEknMXPbXzjj0y0p5qcqT2T/view)',
+            location: 'Taipei, Taiwan',
+            date: 'Jul 29 2023',
           },
         ],
       },
