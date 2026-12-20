@@ -38,9 +38,9 @@
   "99908690-4d4a8ed960a6fb9a6657.js.LICENSE.txt": "99908690-4d4a8ed960a6fb9a6657.js.LICENSE.txt",
   "99908690-4d4a8ed960a6fb9a6657.js.map": "99908690-4d4a8ed960a6fb9a6657.js.map",
   "99908690.js": "99908690-4d4a8ed960a6fb9a6657.js",
-  "app-aae3c69f819a3a269d3e.js.LICENSE.txt": "app-aae3c69f819a3a269d3e.js.LICENSE.txt",
-  "app-aae3c69f819a3a269d3e.js.map": "app-aae3c69f819a3a269d3e.js.map",
-  "app.js": "app-aae3c69f819a3a269d3e.js",
+  "app-2bedb737e268ea3e189f.js.LICENSE.txt": "app-2bedb737e268ea3e189f.js.LICENSE.txt",
+  "app-2bedb737e268ea3e189f.js.map": "app-2bedb737e268ea3e189f.js.map",
+  "app.js": "app-2bedb737e268ea3e189f.js",
   "ca339c9a6a8792a04e88eda88cc4bd03b7a0e33e-aae98d1d89d3467d8e4c.js.map": "ca339c9a6a8792a04e88eda88cc4bd03b7a0e33e-aae98d1d89d3467d8e4c.js.map",
   "ca339c9a6a8792a04e88eda88cc4bd03b7a0e33e.js": "ca339c9a6a8792a04e88eda88cc4bd03b7a0e33e-aae98d1d89d3467d8e4c.js",
   "component---cache-caches-gatsby-plugin-offline-app-shell-js-f1df5c2e649993143eef.js.map": "component---cache-caches-gatsby-plugin-offline-app-shell-js-f1df5c2e649993143eef.js.map",
@@ -59,8 +59,8 @@
   "component---gatsby-theme-academic-src-pages-resume-jsx.js": "component---gatsby-theme-academic-src-pages-resume-jsx-d9f59463471326f98371.js",
   "component---gatsby-theme-academic-src-pages-tags-index-jsx-2758c560974c7767aad4.js.map": "component---gatsby-theme-academic-src-pages-tags-index-jsx-2758c560974c7767aad4.js.map",
   "component---gatsby-theme-academic-src-pages-tags-index-jsx.js": "component---gatsby-theme-academic-src-pages-tags-index-jsx-2758c560974c7767aad4.js",
-  "component---gatsby-theme-academic-src-pages-talks-index-jsx-de34c457b07f38dd4ed3.js.map": "component---gatsby-theme-academic-src-pages-talks-index-jsx-de34c457b07f38dd4ed3.js.map",
-  "component---gatsby-theme-academic-src-pages-talks-index-jsx.js": "component---gatsby-theme-academic-src-pages-talks-index-jsx-de34c457b07f38dd4ed3.js",
+  "component---gatsby-theme-academic-src-pages-talks-index-jsx-d5609d7524991dbd7ac1.js.map": "component---gatsby-theme-academic-src-pages-talks-index-jsx-d5609d7524991dbd7ac1.js.map",
+  "component---gatsby-theme-academic-src-pages-talks-index-jsx.js": "component---gatsby-theme-academic-src-pages-talks-index-jsx-d5609d7524991dbd7ac1.js",
   "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-20240416-eoss-index-mdx-d1461182deb95deb5f46.js.map": "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-20240416-eoss-index-mdx-d1461182deb95deb5f46.js.map",
   "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-20240416-eoss-index-mdx.js": "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-20240416-eoss-index-mdx-d1461182deb95deb5f46.js",
   "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-cal-2026-index-mdx-5cab14ab1b61e79353a4.js.map": "component---gatsby-theme-academic-src-templates-post-post-jsx-content-file-path-content-posts-cal-2026-index-mdx-5cab14ab1b61e79353a4.js.map",
@@ -160,6 +160,6 @@
   "static/academicons.ttf": "static/academicons-4f700bbf66a5f360ce3531ea15ac42ed.ttf",
   "static/academicons.woff": "static/academicons-c8b8bfc0fed1197073165a52e48fdf3c.woff",
   "styles.css": "styles.a52f10919ee6c676b5e3.css",
-  "webpack-runtime-24b8c94ad6cc6e8c940b.js.map": "webpack-runtime-24b8c94ad6cc6e8c940b.js.map",
-  "webpack-runtime.js": "webpack-runtime-24b8c94ad6cc6e8c940b.js"
+  "webpack-runtime-3e80987cd33e8c593281.js.map": "webpack-runtime-3e80987cd33e8c593281.js.map",
+  "webpack-runtime.js": "webpack-runtime-3e80987cd33e8c593281.js"
 }
