@@ -10,7 +10,7 @@ module.exports = {
 
 'My expertise spans robotics, control, reinforcement learning, and system software. As a former member of the [Networked Control Robotics Lab (NCRL)](https://en.ncrl.lab.nycu.edu.tw/), led by [Dr. Teng-Hu Cheng](https://me.nycu.edu.tw/en/people/teacher/Teng-Hu-Cheng-18641258), I built a [quadrotor flight control system](/research/flight-control/) that was licensed to the [Taiwan Space Agency (TASA)](https://www.tasa.org.tw/en-US) for scientific research. More recently, I have been working on verifiable software methods for the assurance of safety-critical autonomous systems.',
 
-'I am also an active open-source contributor and present my work and perspectives at various venues, including [Open Source Summit](https://events.linuxfoundation.org/open-source-summit-north-america/), organized by the [Linux Foundation](https://www.linuxfoundation.org/).',
+'I am also an active open-source contributor and present my work and perspectives at venues such as [Open Source Summit](https://events.linuxfoundation.org/open-source-summit-north-america/) organized by the [Linux Foundation](https://www.linuxfoundation.org/).',
   ],
   avatar: 'profile.png',
   professions: [
